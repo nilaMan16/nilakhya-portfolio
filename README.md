@@ -20,3 +20,6 @@ Once GitHub Pages is enabled for this repository, the site is published at https
 
 ## Notes
 Professional details are based on the supplied resume and LinkedIn screenshots. Project demo URLs are not included because none were supplied. The Resume action opens an email request because the PDF itself is not included in this repository yet.
+
+
+Deployment refresh: GitHub Pages workflow trigger.
